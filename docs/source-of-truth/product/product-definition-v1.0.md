@@ -2,7 +2,7 @@
 document_id: AUDORA-PD
 title: Product Definition
 version: 1.0.0
-status: approve
+status: approved
 phase: 2.1
 last_updated: 2026-12-12
 ---
